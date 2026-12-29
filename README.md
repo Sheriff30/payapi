@@ -2,7 +2,7 @@
 
 The site of a payments company, with a real API behind it: make a key, send a request, watch the usage.
 
-**Live:** https://LIVE
+**Live:** https://payapi-lyart.vercel.app
 
 ## What it does
 
