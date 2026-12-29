@@ -1,0 +1,243 @@
+{
+  "site": {
+    "name": "PayAPI",
+    "description": "Start building with our APIs for absolutely free.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu",
+    "footer": "Footer menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "dashboard": "Dashboard",
+    "docs": "Documentation"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This field can’t be empty.",
+    "email": "Please use a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "tooManyKeys": "Five keys at a time. Revoke one first.",
+    "tooManyRequests": "We have your requests from today, and we’re on them."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "demo": {
+    "title": "Ready to start?",
+    "email": "Enter email address",
+    "go": "Schedule a Demo",
+    "done": "Thank you. We’ll write to you to pick a time."
+  },
+  "home": {
+    "title": "Start building with our APIs for absolutely free.",
+    "questions": "Have any questions?",
+    "contact": "Contact Us",
+    "who": "Who we work with",
+    "whoText": "Today, millions of people around the world have successfully connected their accounts to apps they love using our API. We provide developers with the tools they need to create easy and accessible experiences for their users.",
+    "about": "About Us",
+    "code": "A form that takes payments",
+    "easy": "Easy to implement",
+    "easyText": "Our API comes with just a few lines of code. You’ll be up and running in no time. We built our documentation page to integrate payments functionality with ease.",
+    "docs": "Try it there.",
+    "simple": "Simple UI & UX",
+    "simpleText": "Our pre-built form is easy to integrate in your app or website’s checkout flow and designed to optimize conversion.",
+    "phones": "Two phones: a total of $9204 with its items, and the payment going through."
+  },
+  "features": {
+    "finances": {
+      "title": "Personal Finances",
+      "text": "Consolidate financial data from multiple sources and categorize transactions up to 2 years of history. Analyze reports to reconcile activities in your account."
+    },
+    "banking": {
+      "title": "Banking & Coverage",
+      "text": "With our platform, you can speed up account onboarding and support ongoing payments for checking, savings, credit card, and brokerage accounts."
+    },
+    "payments": {
+      "title": "Consumer Payments",
+      "text": "It’s easier to set up secure bank payments with us through a flow designed with the user experience in mind. Customers could instantly authenticate their account."
+    }
+  },
+  "about": {
+    "title": "We empower innovators by delivering access to the financial system",
+    "vision": "Our Vision",
+    "visionText": "Our main goal is to build beautiful consumer experiences along with developer-friendly infrastructure. The result is an intelligent tool that gives everyone the ability to create amazing products that solve big problems. We are deeply focused on democratizing financial services through technology.",
+    "business": "Our Business",
+    "businessText": "At the core of our platform is the technical infrastructure APIs that connect consumers. Our innovative product provides key insights for businesses and individuals, as well as robust reporting for traditional financial institutions and developers.",
+    "photo": "Two of the team at their laptops.",
+    "members": "Team Members",
+    "offices": "Offices in the US",
+    "analyzed": "Transactions analyzed",
+    "culture": "The Culture",
+    "cultureText": "We strongly believe there’s always an opportunity to learn from each other outside of day-to-day work, whether it’s company-wide offsites, internal hackathons, or co-worker meetups. We always value cross-team collaboration and diversity of thought, no matter the job title.",
+    "people": "The People",
+    "peopleText": "We’re all passionate about building a more efficient and inclusive financial infrastructure together. At PayAPI, we have diverse backgrounds and skills."
+  },
+  "products": {
+    "transactions": "Transactions",
+    "auth": "Auth",
+    "identity": "Identity",
+    "investments": "Investments",
+    "assets": "Assets",
+    "liabilities": "Liabilities",
+    "income": "Income"
+  },
+  "plans": {
+    "go": "Request Access",
+    "without": "Not included:",
+    "free": {
+      "name": "Free Plan",
+      "text": "Build and test using our core set of products with up to 100 API requests"
+    },
+    "basic": {
+      "name": "Basic Plan",
+      "text": "Launch your project with unlimited requests and no contractual minimums"
+    },
+    "premium": {
+      "name": "Premium Plan",
+      "text": "Get tailored solutions, volume pricing, and dedicated support for your team"
+    }
+  },
+  "contact": {
+    "heading": "Submit a help request and we’ll get in touch shortly.",
+    "name": "Name",
+    "email": "Email Address",
+    "company": "Company Name",
+    "title": "Title",
+    "message": "Message",
+    "news": "Stay up-to-date with company announcements and updates to our API",
+    "send": "Submit",
+    "join": "Join the thousands of innovators already building with us",
+    "done": "We have it. Someone will answer you shortly."
+  },
+  "docs": {
+    "title": "Documentation",
+    "text": "Seven products, one address and one header. Make a test key, send a request from this page, then copy it into your own code. The sandbox always answers the same thing, so your tests can count on it.",
+    "products": "Products",
+    "from": "From the {plan}",
+    "answers": "What comes back",
+    "status": "Status",
+    "meaning": "What it means",
+    "transactions": "What came in and what went out, with a category for each.",
+    "auth": "The numbers needed to move money from an account.",
+    "identity": "Who an account belongs to, and how sure we are.",
+    "investments": "What somebody holds, and what it is worth today.",
+    "assets": "Everything somebody has, on one day.",
+    "liabilities": "What is owed, at what rate, and when the next payment is.",
+    "income": "Who pays somebody, how often, and how much in a year.",
+    "s200": "Here it is. On the free plan, X-Left says how many requests are left this month.",
+    "s401": "There is no key, or it was revoked.",
+    "s403": "The product is not in your plan. Move to another one on the pricing page.",
+    "s404": "There is no product with that name.",
+    "s429": "The free plan’s 100 requests are used up. They come back on the first of the month."
+  },
+  "try": {
+    "title": "Try it here",
+    "product": "Product",
+    "key": "Your test key",
+    "send": "Send the request",
+    "request": "The request",
+    "answer": "The answer",
+    "took": "{ms} ms",
+    "left": "No requests left this month | One request left this month | {count} requests left this month",
+    "nothing": "Make a key, send the request, and the answer lands here."
+  },
+  "keys": {
+    "title": "Keys",
+    "new": "New key",
+    "newText": "For the sandbox. Name it after where it will live.",
+    "name": "Name",
+    "example": "My first key",
+    "make": "Make the key",
+    "once": "Copy it now. We only keep its fingerprint, so this is the only time it can be shown.",
+    "copy": "Copy",
+    "copied": "Copied.",
+    "kept": "I have it",
+    "none": "No keys yet. Make one and try it in the documentation.",
+    "used": "Used {when}",
+    "unused": "Not used yet",
+    "revoke": "Revoke",
+    "revokeTitle": "Revoke “{name}”?",
+    "revokeText": "Anything still using it will be refused from this moment.",
+    "revoked": "Revoked. It opens nothing now."
+  },
+  "usage": {
+    "title": "The last two weeks",
+    "chart": "Requests, day by day",
+    "day": "{day}: {ok} answered, {refused} refused",
+    "ok": "Answered",
+    "refused": "Refused",
+    "of": "{used} of {limit} requests used this month",
+    "month": "No requests this month | One request this month | {count} requests this month"
+  },
+  "calls": {
+    "title": "Latest requests",
+    "none": "Nothing yet. Your requests appear here as they arrive."
+  },
+  "dashboard": {
+    "emptyTitle": "Pick a plan first",
+    "empty": "The free one is free for good. No card and no account: you can sign up later and keep your keys.",
+    "choose": "See the plans",
+    "change": "Change the plan",
+    "docs": "Open the documentation"
+  },
+  "footer": {
+    "sample": "A sample company: nothing is charged, and the names above are part of the design."
+  }
+}

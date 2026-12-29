@@ -1,0 +1,57 @@
+@import '@fontsource-variable/public-sans';
+@import '@fontsource-variable/readex-pro';
+@import '@fontsource-variable/roboto-mono';
+@import '@fontsource/dm-serif-display/400.css';
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@import './palette.css';
+@import './tokens.css';
+@import './accent.css';
+@import './theme.css';
+@import './utilities.css';
+@import './motion.css';
+@import './site.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-brand-sans: 'Public Sans Variable';
+  --font-brand-arabic: 'Readex Pro Variable';
+  --font-brand-mono: 'Roboto Mono Variable';
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-fg;
+  }
+
+  [dir='rtl'] body {
+    line-height: 1.7;
+  }
+}
+
+@theme inline {
+  --font-display: 'DM Serif Display', var(--font-brand-arabic), system-ui, sans-serif;
+}
+
+@theme inline {
+  --radius-sm: 0.375rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+
+  /* The landing page's own sizes. */
+  --text-5xl: 3.25rem;
+  --text-5xl--line-height: 1.05;
+  --text-6xl: 4rem;
+  --text-6xl--line-height: 1.02;
+  --text-7xl: 5rem;
+  --text-7xl--line-height: 0.98;
+}
+
+/* The display face has one weight; the Arabic one has more, and headings need them. */
+[dir='rtl'] .font-display {
+  font-weight: 700;
+  font-synthesis: none;
+}

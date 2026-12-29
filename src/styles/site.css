@@ -1,0 +1,142 @@
+/* The design's own colours: the night of the dark bands, the pale discs, and the hover of the pink. */
+:root {
+  --night: #1b262f;
+  --night-raised: #2e3f4d;
+  --night-disc: #1f2d39;
+  --night-line: #3a4a58;
+  --night-fg: #fbfcfe;
+  --night-muted: #b8bfc6;
+  --accent-night: #ba4270;
+  --accent-soft: #a8325f;
+  --disc: rgb(54 83 107 / 15%);
+  --line: rgb(54 83 107 / 50%);
+  --float: 10px 10px 25px -10px rgb(54 83 107 / 25%);
+}
+
+.dark {
+  --night: #0d141b;
+  --night-raised: #22303c;
+  --night-disc: #131d26;
+  --accent-night: #ec7fa6;
+  --accent-soft: #f6a3bf;
+  --disc: rgb(150 185 215 / 9%);
+  --line: rgb(170 195 215 / 45%);
+  --float: 10px 10px 25px -10px rgb(0 0 0 / 50%);
+}
+
+@theme inline {
+  --color-night: var(--night);
+  --color-night-raised: var(--night-raised);
+  --color-night-disc: var(--night-disc);
+  --color-night-line: var(--night-line);
+  --color-night-fg: var(--night-fg);
+  --color-night-muted: var(--night-muted);
+  --color-accent-night: var(--accent-night);
+  --color-accent-soft: var(--accent-soft);
+  --color-disc: var(--disc);
+  --color-line: var(--line);
+  --shadow-float: var(--float);
+  --shadow-window: 25px 25px 80px 0 rgb(54 83 107 / 30%);
+}
+
+/* The width of a page's content: the design's 1110, less on smaller screens. */
+@utility frame {
+  width: min(100% - 3rem, 69.375rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 5rem, 69.375rem);
+  }
+}
+
+/* A drawing whose shadow falls outside its box. */
+@utility drawing {
+  position: absolute;
+  top: -11.22%;
+  max-width: none;
+  height: auto;
+}
+
+@utility title-page {
+  @apply font-display text-[32px] leading-9 text-fg md:text-[48px] md:leading-14 lg:text-[56px];
+}
+
+@utility title-section {
+  @apply font-display text-[32px] leading-10 text-fg md:text-[48px] md:leading-14;
+}
+
+@utility title-small {
+  @apply font-display text-[28px] leading-9 text-fg;
+}
+
+/* The display face has no bold; the Arabic one needs it. */
+[dir='rtl'] :is(.title-page, .title-section, .title-small) {
+  font-weight: 700;
+}
+
+/* The kit's quiet buttons, on the dark of the footer. */
+.on-night :is(a, button) {
+  color: var(--night-muted);
+
+  &:hover {
+    background: var(--night-raised);
+    color: var(--night-fg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .phone {
+    animation: phone-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  .typed {
+    animation: typed 0.35s steps(24) both;
+  }
+
+  .tick {
+    animation: tick 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .disc {
+      animation: drift linear both;
+      animation-timeline: scroll();
+    }
+
+    /* The code is written when it comes into view. */
+    .typed {
+      animation-timeline: view();
+      animation-range: entry 0% cover 28%;
+    }
+  }
+}
+
+@keyframes phone-in {
+  from {
+    opacity: 0;
+    transform: translateY(40px) rotate(3deg);
+  }
+}
+
+@keyframes typed {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes tick {
+  from {
+    opacity: 0;
+    transform: scale(0.2) rotate(-30deg);
+  }
+}
+
+@keyframes drift {
+  to {
+    margin-top: 6rem;
+  }
+}
